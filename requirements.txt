@@ -1,1 +1,1 @@
-
+chore: add project dependencies
